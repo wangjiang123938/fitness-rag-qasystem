@@ -3,6 +3,7 @@ import vue from '@vitejs/plugin-vue'
 
 // https://vite.dev/config/
 export default defineConfig({
+	base: '/fitness-rag-qasystem/',
   plugins: [vue()],
   //设置启动的端口号 --- 默认5173
   server: {
